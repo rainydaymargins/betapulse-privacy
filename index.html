@@ -86,7 +86,7 @@
     <p class="meta">
       <strong>Package:</strong> com.rainydaymargins.betapulse<br>
       <strong>Developer:</strong> Rainy Day Margins<br>
-      <strong>Effective Date:</strong> December 29, 2026
+      <strong>Last updated:</strong> January 1, 2027
     </p>
 
     <p>
@@ -101,6 +101,9 @@
       <li><strong>Device & Notification Tokens:</strong> Firebase Cloud Messaging (FCM) push tokens so we can deliver notifications about your app listings and QA feedback. Push tokens are removed when you sign out.</li>
       <li><strong>Advertising & Diagnostic Data:</strong> BetaPulse uses the Google Mobile Ads (AdMob) SDK, which may automatically collect your Advertising ID, approximate (IP-based) location, app interaction events, crash logs, and performance diagnostics to serve ads, run analytics, and prevent fraud.</li>
     </ul>
+
+    <h2>Device Identifier for Fraud Prevention</h2>
+    <p>On Android, BetaPulse may access the Google Play services App Set ID when available. The ID is immediately converted on-device into a one-way salted SHA-256 cryptographic hash; BetaPulse never stores or transmits the raw App Set ID. This hash is used solely for fraud prevention, abuse protection (such as enforcing testing-credit and rewarded-ad limits), security, and compliance, and is never used for advertising or ad personalization. If the App Set ID is unavailable, BetaPulse continues normally using account-based protections. Daily ad-limit records automatically expire within 48 hours, campaign-linked hashes expire automatically after the campaign grace period, and user-linked anti-abuse records are removed if you delete your account.</p>
 
     <h2>2. How We Use Your Information</h2>
     <ul>
